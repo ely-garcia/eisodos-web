@@ -1,0 +1,17 @@
+/referencias/
+/.refs*.jpg
+/.qa-*
+/.vscode/
+/.idea/
+/.agents/
+/.codex/
+/.aws/
+/__pycache__/
+.env
+.env.*
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

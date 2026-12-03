@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es-NI">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EISODOS · Proyecto universitario UAM</title>
+  <meta name="description" content="Conocé EISODOS, una aplicación de escritorio para registrar ingresos y organizar los recursos y actividades académicas de la DIAR.">
+  <meta name="theme-color" content="#020610">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_NI">
+  <meta property="og:title" content="EISODOS · Proyecto universitario UAM">
+  <meta property="og:description" content="Explorá cómo EISODOS registra ingresos y organiza equipos, préstamos y actividades académicas de la DIAR.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio"><img src="assets/logo.webp" alt="" width="612" height="620"><span>EISODOS</span></a>
+      <button class="menu-toggle" type="button" aria-controls="navegacion" aria-expanded="false" hidden>Menú <span aria-hidden="true">☰</span></button>
+      <nav id="navegacion" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#proyecto">El proyecto</a>
+        <a href="#funcionamiento">Cómo funciona</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#galeria">Galería</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="project-label">Proyecto universitario <span>·</span> Universidad Americana</p>
+          <h1 id="titulo">EISODOS</h1>
+          <p class="slogan">Un centro conectado.<br>Una gestión más sencilla.</p>
+          <p class="intro">Una aplicación de escritorio para registrar ingresos y organizar los equipos, préstamos y actividades académicas de la DIAR.</p>
+          <div class="actions">
+            <a class="button primary" href="#proyecto">Explorar el proyecto <span aria-hidden="true">↘</span></a>
+            <a class="button secondary" href="#modulos">Conocer sus módulos</a>
+          </div>
+        </div>
+        <div class="robot-stage"><img src="assets/logo.webp" alt="Robot de EISODOS con casco de inspiración griega y cresta naranja" width="612" height="620"></div>
+      </div>
+    </section>
+
+    <section class="section shell overview" id="proyecto">
+      <div>
+        <h2>Qué es EISODOS</h2>
+        <p class="lead">Una aplicación para apoyar la gestión de la Dirección de Inteligencia Artificial y Robótica (DIAR) de la Universidad Americana, Nicaragua.</p>
+        <p>El proyecto busca reunir información que puede estar dispersa y facilitar la consulta de visitas y la organización de los recursos del centro.</p>
+        <p>Centraliza el registro de ingresos de docentes, estudiantes y visitantes. En el mismo sistema se organiza la información de ambientes, equipos, préstamos y oferta académica.</p>
+        <p>El personal administrador puede consultar los registros y generar reportes a partir de la información disponible.</p>
+      </div>
+      <aside class="name-panel" aria-labelledby="nombre">
+        <h3 id="nombre">El significado del nombre</h3>
+        <p class="greek" lang="el">είσοδος</p>
+        <p><strong>«Entrada» en griego.</strong> El nombre alude al registro de ingresos y al acceso organizado a los espacios de la dirección.</p>
+        <p>El casco de inspiración griega del robot retoma el origen del nombre en la identidad visual del proyecto.</p>
+      </aside>
+    </section>
+
+    <section class="section band" id="funcionamiento">
+      <div class="shell">
+        <h2>Cómo funciona</h2>
+        <p class="lead">Así se registra una visita en la aplicación de escritorio.</p>
+        <ol class="steps">
+          <li><h3>Elegí tu perfil</h3><p>Seleccioná Docente, Estudiante o Visitante.</p></li>
+          <li><h3>Completá la información</h3><p>Ingresá tus datos y los de la visita. Los campos varían según el perfil y el motivo.</p></li>
+          <li><h3>Registrá el ingreso</h3><p>Enviá el registro. La aplicación toma automáticamente la fecha y la hora de ingreso.</p></li>
+        </ol>
+        <div class="profiles">
+          <article>
+            <div class="profile-icon"><img src="assets/docente.webp" alt="" width="160" height="145" loading="lazy" decoding="async"></div>
+            <h3>Docente</h3>
+            <p>Registrá tu ingreso para impartir una clase, trabajar en un proyecto o realizar otra actividad en el centro.</p>
+          </article>
+          <article>
+            <div class="profile-icon"><img src="assets/estudiante.webp" alt="" width="160" height="126" loading="lazy" decoding="async"></div>
+            <h3>Estudiante</h3>
+            <p>Indicá si llegás por una clase, un proyecto o una tutoría.</p>
+          </article>
+          <article>
+            <div class="profile-icon"><img src="assets/visitante.webp" alt="" width="160" height="159" loading="lazy" decoding="async"></div>
+            <h3>Visitante</h3>
+            <p>Indicá tu procedencia, tu identificación y el motivo de tu visita.</p>
+          </article>
+        </div>
+        <div class="admin">
+          <img src="assets/administracion.webp" alt="" width="112" height="107" loading="lazy" decoding="async">
+          <p><strong>Acceso administrativo.</strong> El administrador usa sus credenciales para consultar y gestionar la información del sistema. El registro de visitas se realiza en la aplicación de escritorio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="modulos">
+      <h2>Explorá los módulos</h2>
+      <p class="lead">Conocé las funciones de cada área de administración.</p>
+      <div class="modules">
+        <nav class="module-nav" aria-label="Módulos de EISODOS">
+          <a id="tab-panel" href="#modulo-panel">Panel general</a>
+          <a id="tab-asistencia" href="#modulo-asistencia">Asistencia</a>
+          <a id="tab-inventario" href="#modulo-inventario">Inventario</a>
+          <a id="tab-prestamos" href="#modulo-prestamos">Préstamos</a>
+          <a id="tab-oferta" href="#modulo-oferta">Oferta académica</a>
+          <a id="tab-reportes" href="#modulo-reportes">Reportes</a>
+        </nav>
+        <div class="module-panels">
+          <article class="module-panel" id="modulo-panel">
+            <p class="module-label">Vista de conjunto</p>
+            <h3>Panel general</h3>
+            <p>Consultá una vista de conjunto de la actividad del centro desde la pantalla de administración.</p>
+            <ul>
+              <li>Revisá los indicadores y la distribución de ingresos.</li>
+              <li>Entrá a los módulos desde los accesos directos.</li>
+              <li>Consultá los últimos registros.</li>
+            </ul>
+          </article>
+          <article class="module-panel" id="modulo-asistencia">
+            <p class="module-label">Ingresos y salidas</p>
+            <h3>Asistencia</h3>
+            <p>Consultá los ingresos y las salidas registrados en el centro.</p>
+            <ul>
+              <li>Filtrá por período, persona, ambiente y motivo.</li>
+              <li>Abrí el detalle de un registro.</li>
+              <li>Editá el registro o marcá su salida según las acciones disponibles.</li>
+            </ul>
+          </article>
+          <article class="module-panel" id="modulo-inventario">
+            <p class="module-label">Equipos por ambiente</p>
+            <h3>Inventario</h3>
+            <p>Organizá los equipos y sus unidades por ambiente.</p>
+            <ul>
+              <li>Buscá equipos por nombre, marca, modelo o ambiente.</li>
+              <li>Consultá características y unidades asociadas.</li>
+              <li>Gestioná la información de los equipos.</li>
+            </ul>
+          </article>
+          <article class="module-panel" id="modulo-prestamos">
+            <p class="module-label">Historial de uso</p>
+            <h3>Préstamos</h3>
+            <p>Registrá y consultá el uso de los equipos del centro.</p>
+            <ul>
+              <li>Identificá a la persona usuaria y al docente responsable cuando corresponda.</li>
+              <li>Revisá los equipos asociados a cada préstamo.</li>
+              <li>Consultá la finalización indicada.</li>
+            </ul>
+          </article>
+          <article class="module-panel" id="modulo-oferta">
+            <p class="module-label">Asignaturas y grupos</p>
+            <h3>Oferta académica</h3>
+            <p>Organizá la información de las clases que se imparten en el centro.</p>
+            <ul>
+              <li>Consultá asignaturas, grupos y docentes.</li>
+              <li>Revisá los horarios y cupos registrados.</li>
+              <li>Filtrá la oferta por asignatura, año y semestre.</li>
+            </ul>
+          </article>
+          <article class="module-panel" id="modulo-reportes">
+            <p class="module-label">Generación de PDF</p>
+            <h3>Reportes</h3>
+            <p>Generá documentos PDF a partir de la información del sistema.</p>
+            <ul>
+              <li>Elegí un tipo de reporte disponible, como el de asistencia.</li>
+              <li>Aplicá los filtros disponibles para el tipo elegido.</li>
+              <li>Generá el PDF con la selección.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="galeria">
+      <div class="shell">
+        <h2>Galería</h2>
+        <p class="lead">Abrí las capturas para ver la bienvenida y los formularios de registro.</p>
+        <div class="gallery">
+          <figure>
+            <a class="gallery-link" href="assets/inicio.webp" aria-label="Ampliar pantalla de bienvenida">
+              <img src="assets/inicio-vista.webp" alt="Pantalla de EISODOS con el logo y las opciones Administrador, Docente, Estudiante y Visitante." width="820" height="437" loading="lazy" decoding="async">
+              <span class="zoom" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><h3>Pantalla de bienvenida</h3><p>La aplicación presenta el acceso administrativo y los tres perfiles de registro.</p></figcaption>
+          </figure>
+          <figure>
+            <a class="gallery-link" href="assets/registro-docente.webp" aria-label="Ampliar registro docente">
+              <img src="assets/registro-docente-vista.webp" alt="Formulario docente con campos vacíos de nombre y CIF, selección de ambiente y motivos de visita." width="820" height="437" loading="lazy" decoding="async">
+              <span class="zoom" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><h3>Registro docente</h3><p>Identificación, ambiente y motivo de la visita docente.</p></figcaption>
+          </figure>
+          <figure>
+            <a class="gallery-link" href="assets/registro-estudiante.webp" aria-label="Ampliar registro estudiantil">
+              <img src="assets/registro-estudiante-vista.webp" alt="Formulario estudiantil con campos vacíos de nombre y CIF y opciones de clases, proyecto y tutoría." width="820" height="437" loading="lazy" decoding="async">
+              <span class="zoom" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><h3>Registro estudiantil</h3><p>Datos de ingreso para clases, proyectos y tutorías.</p></figcaption>
+          </figure>
+          <figure>
+            <a class="gallery-link" href="assets/registro-visitante.webp" aria-label="Ampliar registro de visitantes">
+              <img src="assets/registro-visitante-vista.webp" alt="Formulario de visitante con campos vacíos y opciones de procedencia UAM y externa." width="820" height="437" loading="lazy" decoding="async">
+              <span class="zoom" aria-hidden="true">↗</span>
+            </a>
+            <figcaption><h3>Registro de visitantes</h3><p>Datos de identificación, procedencia y visita.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell tech">
+      <div>
+        <h2>Tecnologías</h2>
+        <p class="lead">Herramientas con las que se desarrolló la aplicación de escritorio.</p>
+        <p>Esta página informativa usa HTML, CSS y JavaScript.</p>
+      </div>
+      <dl>
+        <div><dt>Java</dt><dd>Lógica de la aplicación.</dd></div>
+        <div><dt>JavaFX y FXML</dt><dd>Interfaz de escritorio.</dd></div>
+        <div><dt>AtlantaFX</dt><dd>Temas y presentación visual.</dd></div>
+        <div><dt>PostgreSQL</dt><dd>Almacenamiento de información.</dd></div>
+        <div><dt>JDBC</dt><dd>Comunicación con la base de datos.</dd></div>
+        <div><dt>JasperReports</dt><dd>Generación de reportes PDF.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section band">
+      <div class="shell faq">
+        <h2>Preguntas frecuentes</h2>
+        <div>
+          <details><summary>¿Qué significa EISODOS?</summary><p>Viene de είσοδος, una palabra griega que significa «entrada». El nombre alude al registro de ingresos al centro.</p></details>
+          <details><summary>¿Quiénes pueden registrar una visita?</summary><p>Docentes, estudiantes y visitantes pueden registrar su ingreso desde el perfil que les corresponde en la aplicación.</p></details>
+          <details><summary>¿Se puede registrar un ingreso desde esta web?</summary><p>El registro se hace en la aplicación de escritorio. Acá podés conocer los pasos y ver cómo luce el sistema.</p></details>
+          <details><summary>¿Qué administra el sistema?</summary><p>La información de visitas, ambientes, equipos, préstamos y oferta académica. También permite consultar registros y generar reportes PDF.</p></details>
+          <details><summary>¿La aplicación se puede usar desde un navegador?</summary><p>EISODOS se ejecuta como aplicación de escritorio. Desde el navegador podés visitar esta página informativa.</p></details>
+          <details><summary>¿Qué muestra esta página?</summary><p>Presenta el proyecto universitario, explica el recorrido de registro y permite explorar sus módulos y capturas.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell">
+      <div class="closing">
+        <h2>Conocé EISODOS en nuestro stand</h2>
+        <div class="academic-credit">
+          <p>Desarrollado como proyecto final de la clase Programación de Aplicaciones de Escritorio.</p>
+          <p><strong>Docente responsable: Ing. Norman Cash Arcia.</strong></p>
+          <p>Ingeniería en Sistemas de Información · Universidad Americana</p>
+        </div>
+        <!-- Agregá aquí los nombres del equipo cuando estén verificados. -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <p><strong>EISODOS</strong> <span>· Universidad Americana</span></p>
+      <a href="#inicio">Volver al inicio ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="visor" aria-labelledby="visor-titulo">
+    <div class="dialog-heading">
+      <h2 id="visor-titulo"></h2>
+      <form method="dialog"><button class="button secondary" autofocus>Cerrar <span aria-hidden="true">×</span></button></form>
+    </div>
+    <img id="visor-imagen" alt="" width="1600" height="852">
+  </dialog>
+</body>
+</html>
